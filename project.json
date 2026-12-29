@@ -1,0 +1,114 @@
+{
+  "format": 1,
+  "name": "Luz com dimmer",
+  "license": "CERN-OHL-P-2.0",
+  "author": "3D New Era AI",
+  "firmware": "dimmer.hex",
+  "source": "dimmer.c",
+  "repository": "leandrodaf/luz-com-dimmer",
+  "parts": [
+    {
+      "id": "R1",
+      "kind": "potentiometer",
+      "ohms": 10000.0,
+      "turn": 0.3,
+      "legs": [
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "R2",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "c10",
+        "c14"
+      ]
+    },
+    {
+      "id": "D1",
+      "kind": "led",
+      "color": "white",
+      "legs": [
+        "d14",
+        "d15"
+      ]
+    },
+    {
+      "id": "S1",
+      "kind": "button",
+      "legs": [
+        "e22",
+        "f22"
+      ]
+    },
+    {
+      "id": "LCD1",
+      "kind": "lcd",
+      "legs": [
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ],
+      "stand": [
+        130.07000732421875,
+        80.9000015258789
+      ]
+    }
+  ],
+  "wires": [
+    {
+      "from": "A0",
+      "to": "a4",
+      "color": "#e0a526"
+    },
+    {
+      "from": "D9",
+      "to": "a10",
+      "color": "#e8752f"
+    },
+    {
+      "from": "D2",
+      "to": "a22",
+      "color": "#3f7fd9"
+    },
+    {
+      "from": "a3",
+      "to": "B-3",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "a5",
+      "to": "B+5",
+      "color": "#d83a34"
+    },
+    {
+      "from": "a15",
+      "to": "B-15",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "j22",
+      "to": "T-22",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "T-30",
+      "to": "B-30",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "GND",
+      "to": "B-1",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "5V",
+      "to": "B+2",
+      "color": "#d83a34"
+    }
+  ]
+}
